@@ -2,4 +2,4 @@ Welcome to the pyHiM wiki!
 
 Installation instructions can be found below.
 
-Running Instructions can be found here.
+Running Instructions can be found .
