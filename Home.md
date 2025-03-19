@@ -1,5 +1,5 @@
-Welcome to the pyHiM wiki!
+## New functionalities of pyHiM
 
-Installation instructions can be found [here](https://github.com/marcnol/pyHiM/wiki/Installing-pyHiM).
+### March 2025
 
-Running Instructions can be found [here](https://github.com/marcnol/pyHiM/wiki/Running).
+- [trace_impute_genomic_coordinates.py]. 
