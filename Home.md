@@ -3,11 +3,11 @@
 ### March 2025
 
 - [updated trace_analyzer.py to enable intensity filtering](https://github.com/pyHi-M/pyHiM/wiki/update-trace_filter-to-add-spot-intensity-filtering)
-- [trace_impute_genomic_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_impute_genomic_coordinates.py)
-- [trace_correct_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_correct_coordinates.py)
-- [trace_stats.py](https://github.com/pyHi-M/pyHiM/wiki/trace_stats.py)
-- [localization_merge.py](https://github.com/pyHi-M/pyHiM/wiki/localization_merge)
+- [new: trace_impute_genomic_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_impute_genomic_coordinates.py)
+- [new: trace_correct_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_correct_coordinates.py)
+- [new: trace_stats.py](https://github.com/pyHi-M/pyHiM/wiki/trace_stats.py)
+- [new: localization_merge.py](https://github.com/pyHi-M/pyHiM/wiki/localization_merge)
 
 ### Feb 2025
-- [update to trace_analyzer.py](https://github.com/pyHi-M/pyHiM/wiki/update-trace-analyzer)
-- [trace_splitter.py](https://github.com/pyHi-M/pyHiM/wiki/trace_splitter.py)
+- [update to trace_analyzer.py to plot localization histograms](https://github.com/pyHi-M/pyHiM/wiki/update-trace-analyzer)
+- [new: trace_splitter.py](https://github.com/pyHi-M/pyHiM/wiki/trace_splitter.py)
