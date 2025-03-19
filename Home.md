@@ -2,6 +2,7 @@
 
 ### March 2025
 
+- [updated trace_analyzer.py to enable intensity filtering](https://github.com/pyHi-M/pyHiM/wiki/update-trace_filter-to-add-spot-intensity-filtering)
 - [trace_impute_genomic_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_impute_genomic_coordinates.py)
 - [trace_correct_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_correct_coordinates.py)
 - [trace_stats.py](https://github.com/pyHi-M/pyHiM/wiki/trace_stats.py)
