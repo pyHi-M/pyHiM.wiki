@@ -2,7 +2,7 @@
 
 ### March 2025
 
-- [trace_pearsons.py](https://github.com/pyHi-M/pyHiM/wiki/trace_pearsons.py)
+- [new: trace_pearsons.py](https://github.com/pyHi-M/pyHiM/wiki/trace_pearsons.py)
 - [new: plot_3way.py](https://github.com/pyHi-M/pyHiM/wiki/plot_3way.py)
 - [new: plot_4M.py](https://github.com/pyHi-M/pyHiM/wiki/plot_4M.py)
 - [updated trace_analyzer.py to enable intensity filtering](https://github.com/pyHi-M/pyHiM/wiki/update-trace_filter-to-add-spot-intensity-filtering)
