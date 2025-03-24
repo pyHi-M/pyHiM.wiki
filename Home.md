@@ -1,6 +1,7 @@
 ## New functionalities of pyHiM
 
 ### March 2025
+- [tutorial: plot 4M and 3-way interactions](https://github.com/pyHi-M/pyHiM/wiki/Plotting-4M-and-3%E2%80%90way-interactions)
 - [tutorial: filter traces by spot intensity](https://github.com/pyHi-M/pyHiM/wiki/Spot-intensity-trace-filtering)
 - [new: trace_pearsons.py](https://github.com/pyHi-M/pyHiM/wiki/trace_pearsons.py)
 - [new: plot_3way.py](https://github.com/pyHi-M/pyHiM/wiki/plot_3way.py)
