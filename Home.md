@@ -1,10 +1,10 @@
 ## New functionalities of pyHiM
 
 ### March 2025
-- [tutorial: plot 4M and 3-way interactions](https://github.com/pyHi-M/pyHiM/wiki/Plotting-4M-and-3%E2%80%90way-interactions)
+- [tutorial: plot 4M and 3-way interactions](wiki/Plotting-4M-and-3%E2%80%90way-interactions)
 - [tutorial: filter traces by spot intensity](wiki/Spot-intensity-trace-filtering)
-- [new: trace_pearsons.py](https://github.com/pyHi-M/pyHiM/wiki/trace_pearsons.py)
-- [new: plot_3way.py](https://github.com/pyHi-M/pyHiM/wiki/plot_3way.py)
+- [new: trace_pearsons.py](wiki/trace_pearsons.py)
+- [new: plot_3way.py](wiki/plot_3way.py)
 - [new: plot_4M.py](https://github.com/pyHi-M/pyHiM/wiki/plot_4M.py)
 - [updated trace_analyzer.py to enable intensity filtering](https://github.com/pyHi-M/pyHiM/wiki/update-trace_filter-to-add-spot-intensity-filtering)
 - [new: trace_impute_genomic_coordinates.py](https://github.com/pyHi-M/pyHiM/wiki/trace_impute_genomic_coordinates2.py)
