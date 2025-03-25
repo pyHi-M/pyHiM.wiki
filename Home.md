@@ -3,6 +3,7 @@
 ### March 2025
 - [tutorial: plot 4M and 3-way interactions](wiki/Plotting-4M-and-3%E2%80%90way-interactions)
 - [tutorial: filter traces by spot intensity](wiki/Spot-intensity-trace-filtering)
+- [new: localization_cp_files.py](wiki/localization_cp_files.py)
 - [new: trace_pearsons.py](wiki/trace_pearsons.py)
 - [new: plot_3way.py](wiki/plot_3way.py)
 - [new: plot_4M.py](wiki/plot_4M.py)
